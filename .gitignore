@@ -1,0 +1,24 @@
+# Binaries
+github-due-diligence-collector
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Test binary
+*.test
+
+# Output coverage
+*.out
+
+# Reports
+*.csv
+*.json
+*.xlsx
+test-output/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
