@@ -93,7 +93,6 @@ func (g *ExcelGenerator) generateMetadataSheet(f *excelize.File, dd *models.DueD
 		{"Following", dd.Following},
 		{"Total Stars", dd.TotalStars},
 		{"Total Forks", dd.TotalForks},
-		{"Recent Commits", dd.RecentCommits},
 		{"Collected At", dd.CollectedAt.Format("2006-01-02 15:04:05")},
 	}
 

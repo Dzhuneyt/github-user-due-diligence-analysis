@@ -24,8 +24,8 @@ A command-line tool for collecting comprehensive due diligence information about
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/github-due-diligence-collector.git
-cd github-due-diligence-collector
+git clone https://github.com/Dzhuneyt/github-user-due-diligence-analysis.git
+cd github-user-due-diligence-analysis
 
 # Build the application
 go build -o github-due-diligence-collector

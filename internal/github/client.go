@@ -135,6 +135,7 @@ func (c *Client) GetUserContributions(username string) (*models.ContributionStat
 		for _, day := range week.ContributionDays {
 			date, err := time.Parse("2006-01-02", day.Date)
 			if err != nil {
+				fmt.Printf("Warning: failed to parse contribution date '%s': %v\n", day.Date, err)
 				continue
 			}
 			stats.DailyContributions = append(stats.DailyContributions, models.DailyContribution{
